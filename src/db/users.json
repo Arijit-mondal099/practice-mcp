@@ -1,0 +1,39 @@
+[
+  {
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "phone": "+1-555-0101",
+    "address": "123 Main St, New York, NY 10001"
+  },
+  {
+    "name": "Sarah Johnson",
+    "email": "sarah.johnson@example.com",
+    "phone": "+1-555-0102",
+    "address": "456 Oak Ave, Los Angeles, CA 90001"
+  },
+  {
+    "name": "Michael Chen",
+    "email": "michael.chen@example.com",
+    "phone": "+1-555-0103",
+    "address": "789 Pine Rd, Chicago, IL 60601"
+  },
+  {
+    "name": "Emma Davis",
+    "email": "emma.davis@example.com",
+    "phone": "+1-555-0104",
+    "address": "321 Elm St, Houston, TX 77001"
+  },
+  {
+    "name": "Alex Rodriguez",
+    "email": "alex.rodriguez@example.com",
+    "phone": "+1-555-0105",
+    "address": "654 Maple Dr, Phoenix, AZ 85001"
+  },
+  {
+    "id": 7,
+    "name": "arijit mondal",
+    "email": "arijit@gmail.com",
+    "phone": "1234567899",
+    "address": "vill - madda, P.O - madda, P.S - beldanga, PIN - 742133, dist - MSD, Subdivision (Mahakuma) - berharampur, State - West bengale"
+  }
+]
